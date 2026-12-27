@@ -24,10 +24,10 @@ CareerScope is a Job Market Intelligence dashboard designed to analyze India's t
 ## 📊 Dashboard Screenshots
 
 ### 1. Overview
-![Overview](output/Overview.png)
+![Overview](output/overview.png)
 
 ### 2. Skills Analysis
-![Skills Analysis](output/Skills%20Analysis.png)
+![Skills Analysis](output/skills%20analysis.png)
 
 ### 3. Salary Analysis
 ![Salary Analysis](output/Salary%20Analysis.png)
